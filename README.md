@@ -1,11 +1,28 @@
-<p align="center"><samp><a href="https://www.linkedin.com/in/giovanni-bardelli/">linkedin</a> &nbsp; / &nbsp; <a href="https://circuit-studio-nu.vercel.app">circuit studio</a> &nbsp; / &nbsp; <a href="https://github.com/gbardelli?tab=repositories">repositories</a></samp></p>
+<h1 align="center">Hey, I'm Giovanni Bardelli 👋</h1>
 
-I'm a Systems Engineering student in Lima. I work on **Seren** at [HolarQ](https://www.holarq.com/es), helping teams spot early signs of conflict in local communities.
+<p align="center">
+  <strong>Systems Engineering student in Lima, Peru</strong><br>
+  Building Seren at <a href="https://www.holarq.com/es">HolarQ</a>.
+</p>
 
-### Selected work
+<p align="center">
+  <a href="https://www.linkedin.com/in/giovanni-bardelli/">LinkedIn</a> ·
+  <a href="https://circuit-studio-nu.vercel.app">Circuit Studio</a> ·
+  <a href="https://github.com/gbardelli?tab=repositories">Repositories</a>
+</p>
 
-**[Circuit Studio](https://github.com/gbardelli/circuit-studio)** · TypeScript · [Try it in your browser ↗](https://circuit-studio-nu.vercel.app)  
-Draw a schematic while a teammate wires the breadboard. Both views share one circuit and show which connections are still missing.
+## About me
 
-**[ProximAlert](https://github.com/gbardelli/ProximAlert-dual)** · C++ · [First prototype](https://github.com/gbardelli/ProximAlert)  
-A dark LED used to mean two things. The path was clear, or the sensor had failed. I added a green light to confirm a clear reading.
+I work on tools that help teams spot early signs of conflict in local communities. Outside work, I build [Arduino projects](https://github.com/gbardelli/ProximAlert-dual) and software for people who like tinkering with electronics.
+
+## Circuit Studio
+
+I built a collaborative circuit simulator. You can draw a schematic while a teammate wires the same circuit on a virtual breadboard.
+
+[Try it in your browser](https://circuit-studio-nu.vercel.app) · [View source](https://github.com/gbardelli/circuit-studio)
+
+## Skills
+
+<p align="center">
+  <img width="384" src="https://skillicons.dev/icons?i=ts,react,vite,nodejs,cpp,arduino,java,git" alt="TypeScript, React, Vite, Node.js, C++, Arduino, Java and Git">
+</p>
