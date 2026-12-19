@@ -1,6 +1,6 @@
 ### Giovanni Bardelli Darcourt
 
-I'm a software engineer in Lima, Peru. At [HolarQ](https://www.holarq.com/es), I work on Seren, which helps teams spot early signs of conflict in local communities.
+I'm a Systems Engineering student in Lima, Peru. At [HolarQ](https://www.holarq.com/es), I work on Seren, which helps teams spot early signs of conflict in local communities.
 
 **[Circuit Studio](https://circuit-studio-nu.vercel.app)** · [Source](https://github.com/gbardelli/circuit-studio)
 
