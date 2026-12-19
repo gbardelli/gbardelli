@@ -1,5 +1,3 @@
-![Giovanni Bardelli Darcourt — Systems Engineering student in Lima, Peru](./signals.svg)
-
 <p align="center"><samp><a href="https://www.linkedin.com/in/giovanni-bardelli/">linkedin</a> &nbsp; / &nbsp; <a href="https://circuit-studio-nu.vercel.app">circuit studio</a> &nbsp; / &nbsp; <a href="https://github.com/gbardelli?tab=repositories">repositories</a></samp></p>
 
 I'm a Systems Engineering student in Lima. I work on **Seren** at [HolarQ](https://www.holarq.com/es), helping teams spot early signs of conflict in local communities.
