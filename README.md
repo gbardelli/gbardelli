@@ -1,13 +1,13 @@
-### Giovanni Bardelli Darcourt
+![Giovanni Bardelli Darcourt — Systems Engineering student in Lima, Peru](./signals.svg)
 
-I'm a Systems Engineering student in Lima, Peru. At [HolarQ](https://www.holarq.com/es), I work on Seren, which helps teams spot early signs of conflict in local communities.
+<p align="center"><samp><a href="https://www.linkedin.com/in/giovanni-bardelli/">linkedin</a> &nbsp; / &nbsp; <a href="https://circuit-studio-nu.vercel.app">circuit studio</a> &nbsp; / &nbsp; <a href="https://github.com/gbardelli?tab=repositories">repositories</a></samp></p>
 
-**[Circuit Studio](https://circuit-studio-nu.vercel.app)** · [Source](https://github.com/gbardelli/circuit-studio)
+I'm a Systems Engineering student in Lima. I work on **Seren** at [HolarQ](https://www.holarq.com/es), helping teams spot early signs of conflict in local communities.
 
-I built a collaborative circuit simulator that runs in the browser. Two people can work on the same Arduino circuit, one drawing a schematic while the other wires a breadboard. Both views share the same connections, so you can see which wires are still missing.
+### Selected work
 
-**[ProximAlert](https://github.com/gbardelli/ProximAlert-dual)** · [First prototype](https://github.com/gbardelli/ProximAlert)
+**[Circuit Studio](https://github.com/gbardelli/circuit-studio)** · TypeScript · [Try it in your browser ↗](https://circuit-studio-nu.vercel.app)  
+Draw a schematic while a teammate wires the breadboard. Both views share one circuit and show which connections are still missing.
 
-My first version turned on a red LED when something came within 10 cm of an ultrasonic sensor. The interesting question was what a dark LED meant. Was the path clear, or did the sensor fail? The second version uses green to confirm a clear path and handles invalid readings separately.
-
-[LinkedIn](https://www.linkedin.com/in/giovanni-bardelli/)
+**[ProximAlert](https://github.com/gbardelli/ProximAlert-dual)** · C++ · [First prototype](https://github.com/gbardelli/ProximAlert)  
+A dark LED used to mean two things. The path was clear, or the sensor had failed. I added a green light to confirm a clear reading.
