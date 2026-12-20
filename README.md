@@ -1,4 +1,4 @@
-<p align="center"><img src="assets/gb-monogram.png" alt="GB monogram" width="88" height="88"></p>
+<img src="assets/banner-ultramarine.png" alt="" width="100%" height="112">
 
 <h1 align="center">Giovanni Bardelli</h1>
 
