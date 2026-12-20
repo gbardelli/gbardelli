@@ -1,4 +1,4 @@
-<img src="assets/banner-ultramarine.png" alt="" width="100%" height="112">
+![](assets/banner-interference.png)
 
 <h1 align="center">Giovanni Bardelli</h1>
 
