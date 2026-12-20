@@ -1,7 +1,7 @@
 <h1 align="center">Giovanni Bardelli</h1>
 
 <p align="center">
-  <strong>Systems Engineering @ ULIMA | Software Engineer at HolarQ</strong><br>
+  <strong>Systems Engineering @ ULIMA | Software Engineer at <a href="https://www.holarq.com/es">HolarQ</a></strong><br>
   Product engineering with a focus on interaction design
 </p>
 
