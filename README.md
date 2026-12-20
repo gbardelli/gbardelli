@@ -1,4 +1,4 @@
-![](assets/banner.png)
+![](assets/profile-banner.png)
 
 <h1 align="center">Giovanni Bardelli</h1>
 
