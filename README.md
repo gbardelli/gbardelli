@@ -11,7 +11,7 @@
 
 Systems Engineering student at Universidad de Lima (top 10%). Building Seren at HolarQ. Seren is the operating system for community relations in the extractive industry. It helps teams track commitments to local communities, spot early signs of conflict, and simulate how tensions could escalate.
 
-I build software that helps teams see what's changing on the ground and decide what to do next.
+I design how products feel and engineer how they work.
 
 ## Skills
 
