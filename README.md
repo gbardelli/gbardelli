@@ -1,3 +1,5 @@
+![](assets/banner.png)
+
 <h1 align="center">Giovanni Bardelli</h1>
 
 <p align="center">
