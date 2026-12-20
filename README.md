@@ -7,7 +7,7 @@
 
 ## About me
 
-Systems Engineering student at Universidad de Lima (top 10%). Building Seren at [HolarQ](https://www.holarq.com/es), an AI-powered platform that helps teams in the extractive industry spot early signs of conflict in local communities.
+Systems Engineering student at Universidad de Lima (top 10%). Building Seren at [HolarQ](https://www.holarq.com/es), a platform that helps teams spot early signs of conflict in local communities and simulate how those conflicts might unfold.
 
 I work across frontend development and product engineering, building fast, well-designed web and mobile software for operational teams.
 
