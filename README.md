@@ -7,6 +7,7 @@
 
 <p align="center">
   <a href="https://www.linkedin.com/in/giovanni-bardelli/">LinkedIn</a> ·
+  <a href="mailto:giovanni.bardelli.d@gmail.com">Email</a> ·
   <a href="https://github.com/gbardelli?tab=repositories">Repositories</a>
 </p>
 
