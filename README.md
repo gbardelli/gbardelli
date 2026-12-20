@@ -1,5 +1,7 @@
 <h1 align="center">Giovanni Bardelli</h1>
 
+<p align="center"><strong>Systems Engineering @ULIMA | Software Engineer @ HolarQ</strong></p>
+
 <p align="center">
   <a href="https://www.linkedin.com/in/giovanni-bardelli/">LinkedIn</a> ·
   <a href="https://github.com/gbardelli?tab=repositories">Repositories</a>
@@ -7,9 +9,9 @@
 
 ## About me
 
-Systems Engineering student at Universidad de Lima (top 10%). Building Seren at [HolarQ](https://www.holarq.com/es), the operating system for community relations in the extractive industry. It helps teams track commitments to local communities, spot early signs of conflict, and simulate how tensions could escalate.
+Systems Engineering student at Universidad de Lima (top 10%). Building Seren at HolarQ. Seren is the operating system for community relations in the extractive industry. It helps teams track commitments to local communities, spot early signs of conflict, and simulate how tensions could escalate.
 
-I work across frontend development and product engineering, building fast, well-designed web and mobile software for operational teams.
+I build software that helps teams see what's changing on the ground and decide what to do next.
 
 ## Skills
 
