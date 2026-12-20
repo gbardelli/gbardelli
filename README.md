@@ -1,4 +1,4 @@
-![](assets/interaction-banner.png)
+<img src="assets/banner-metal.png" alt="" width="100%" height="112">
 
 <h1 align="center">Giovanni Bardelli</h1>
 
