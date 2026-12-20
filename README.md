@@ -2,7 +2,7 @@
 
 <p align="center">
   <strong>Systems Engineering @ ULIMA | Software Engineer at HolarQ</strong><br>
-  I design and build products from the first sketch to production.
+  Product engineering with a focus on interaction design
 </p>
 
 <p align="center">
